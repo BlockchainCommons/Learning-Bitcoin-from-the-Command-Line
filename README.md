@@ -1,4 +1,4 @@
-# Learning Bitcoin from the Command Line 2.2.2
+# Learning Bitcoin from the Command Line 3.0 (in process)
 ### _by Christopher Allen and Shannon Appelcline_
 
 ![](https://www.blockchaincommons.com/images/projects/lbtc-screen.png)
@@ -26,142 +26,163 @@ If you'd like to make your own translation, please see [Contributing](https://gi
 
 ### PART ONE: PREPARING FOR BITCOIN
 
-**Status:** Finished. Updated for 0.20.
+* [1.0: Introduction to Programming with Bitcoin Core and Lightning](docs/01_0_Introduction.md)
+    * [Interlude: Introducing Bitcoin](docs/01_1_Introducing_Bitcoin.md)
+* [2.0: Setting Up a Bitcoin-Core VPS](docs/02_0_Setting_Up_a_Bitcoin-Core_VPS.md)
+  * [2.1: Setting Up a Bitcoin-Core VPS with Bitcoin Standup](docs/02_1_Setting_Up_a_Bitcoin-Core_VPS_with_StackScript.md)
+  * [2.2: Setting Up a Bitcoin-Core Machine via Other Means](docs/02_2_Setting_Up_Bitcoin_Core_Other.md)
 
-* [1.0: Introduction to Programming with Bitcoin Core and Lightning](01_0_Introduction.md)
-    * [Interlude: Introducing Bitcoin](01_1_Introducing_Bitcoin.md)
-* [2.0: Setting Up a Bitcoin-Core VPS](02_0_Setting_Up_a_Bitcoin-Core_VPS.md)
-  * [2.1: Setting Up a Bitcoin-Core VPS with Bitcoin Standup](02_1_Setting_Up_a_Bitcoin-Core_VPS_with_StackScript.md)
-  * [2.2: Setting Up a Bitcoin-Core Machine via Other Means](02_2_Setting_Up_Bitcoin_Core_Other.md)
+### PART TWO: SENDING TRANSACTIONS
 
-### PART TWO: USING BITCOIN-CLI
+* [3.0: Preparing Your Bitcoin Wallet](docs/03_0_Preparing_Your_Bitcoin_Wallet.md)
+  * [3.1: Verifying Your Bitcoin Setup](docs/03_1_Verifying_Your_Bitcoin_Setup.md)
+  * [3.2: Knowing Your Bitcoin Setup](docs/03_2_Knowing_Your_Bitcoin_Setup.md)
+  * [3.3: Setting Up Your Wallet](docs/03_3_Setting_Up_Your_Wallet.md) 
+  * [3.4: Understanding the Descriptor Wallet](docs/03_4_Understanding_the_Descriptor_Wallet.md)
+* [4.0: Preparing Your Bitcoin Addresses](docs/04_0_Preparing_Your_Bitcoin_Addresses.md)
+  * [4.1: Understanding the Address](docs/04_1_Understanding_the_Address.md)
+  * [4.2: Integrating Addresses and Descriptors](docs/04_2_Integrating_Addresses_Descriptors.md)
+  * [4.3: Creating QR Codes for Addresses](docs/04_3Creating_QR_Codes_for_Addresses.md)
+  * [4.4: Receiving a Transaction](docs/04_4_Receiving_a_Transaction.md)
+    * [Interlude: Using Command-Line Variables](docs/04_4a_Interlude_Using_Command-Line_Variables.md)
+* [5.0: Sending Bitcoin Transactions](docs/05_0_Sending_Bitcoin_Transactions.md) 
+  * [5.1: Sending Coins the Easy Way](docs/05_1_Sending_Coins_The_Easy_Way.md) 
+  * [5.2: Creating a Raw Transaction](docs/05_2_Creating_a_Raw_Transaction.md) 
+     * [Interlude: Using JQ](docs/05_2a_Interlude_Using_JQ.md) 
+  * [5.3: Creating a Raw Transaction with Named Arguments](docs/05_3_Creating_a_Raw_Transaction_with_Named_Arguments.md)
+  * [5.4: Sending Coins with Raw Transactions](docs/05_4_Sending_Coins_with_a_Raw_Transaction.md)
+     * [Interlude: Using Curl](docs/05_4a_Interlude_Using_Curl.md)
+  * [5.5: Sending Coins with Automated Raw Transactions](docs/05_5_Sending_Coins_with_Automated_Raw_Transactions.md)
+  * [5.6: Sending Other Types of Transactions](docs/05_6_Sending_Coins_to_Other_Addresses.md) 
+* [6.0: Controlling Bitcoin Transactions](docs/06_0_Controlling_Bitcoin_Transactions.md)
+  * [6.1 Watching for Stuck Transactions](docs/06_1_Watching_for_Stuck_Transactions.md)
+  * [6.2: Resending a Transaction with RBF](docs/06_2_Resending_a_Transaction_with_RBF.md)
+  * [6.3: Funding a Transaction with CPFP](docs/06_3_Funding_a_Transaction_with_CPFP.md)
 
-**Status:** Finished. Updated for 0.20.
+### PART THREE: EXPANDING BITCOIN
 
-* [3.0: Understanding Your Bitcoin Setup](03_0_Understanding_Your_Bitcoin_Setup.md)
-  * [3.1: Verifying Your Bitcoin Setup](03_1_Verifying_Your_Bitcoin_Setup.md)
-  * [3.2: Knowing Your Bitcoin Setup](03_2_Knowing_Your_Bitcoin_Setup.md)
-  * [3.3: Setting Up Your Wallet](03_3_Setting_Up_Your_Wallet.md)
-    * [Interlude: Using Command-Line Variables](03_3__Interlude_Using_Command-Line_Variables.md)
-  * [3.4: Receiving a Transaction](03_4_Receiving_a_Transaction.md)
-  * [3.5: Understanding the Descriptor](03_5_Understanding_the_Descriptor.md)
-* [4.0: Sending Bitcoin Transactions](04_0_Sending_Bitcoin_Transactions.md)
-  * [4.1: Sending Coins the Easy Way](04_1_Sending_Coins_The_Easy_Way.md)
-  * [4.2: Creating a Raw Transaction](04_2_Creating_a_Raw_Transaction.md)
-     * [Interlude: Using JQ](04_2__Interlude_Using_JQ.md)
-  * [4.3: Creating a Raw Transaction with Named Arguments](04_3_Creating_a_Raw_Transaction_with_Named_Arguments.md)
-  * [4.4: Sending Coins with Raw Transactions](04_4_Sending_Coins_with_a_Raw_Transaction.md)
-     * [Interlude: Using Curl](04_4__Interlude_Using_Curl.md)
-  * [4.5: Sending Coins with Automated Raw Transactions](04_5_Sending_Coins_with_Automated_Raw_Transactions.md)
-  * [4.6: Creating a Segwit Transaction](04_6_Creating_a_Segwit_Transaction.md)
-* [5.0: Controlling Bitcoin Transactions](05_0_Controlling_Bitcoin_Transactions.md)
-  * [5.1 Watching for Stuck Transactions](05_1_Watching_for_Stuck_Transactions.md)
-  * [5.2: Resending a Transaction with RBF](05_2_Resending_a_Transaction_with_RBF.md)
-  * [5.3: Funding a Transaction with CPFP](05_3_Funding_a_Transaction_with_CPFP.md)
-* [6.0: Expanding Bitcoin Transactions with Multisigs](06_0_Expanding_Bitcoin_Transactions_Multisigs.md)
-  * [6.1: Sending a Transaction with a Multisig](06_1_Sending_a_Transaction_to_a_Multisig.md)
-  * [6.2: Spending a Transaction with a Multisig](06_2_Spending_a_Transaction_to_a_Multisig.md)
-  * [6.3: Sending & Spending an Automated Multisig](06_3_Sending_an_Automated_Multisig.md)
-* [7.0: Expanding Bitcoin Transactions with PSBTs](07_0_Expanding_Bitcoin_Transactions_PSBTs.md)
-  * [7.1: Creating a Partially Signed Bitcoin Transaction](07_1_Creating_a_Partially_Signed_Bitcoin_Transaction.md)
-  * [7.2: Using a Partially Signed Bitcoin Transaction](07_2_Using_a_Partially_Signed_Bitcoin_Transaction.md)
-  * [7.3: Integrating with Hardware Wallets](07_3_Integrating_with_Hardware_Wallets.md)
-* [8.0: Expanding Bitcoin Transactions in Other Ways](08_0_Expanding_Bitcoin_Transactions_Other.md)
-  * [8.1: Sending a Transaction with a Locktime](08_1_Sending_a_Transaction_with_a_Locktime.md)
-  * [8.2: Sending a Transaction with Data](08_2_Sending_a_Transaction_with_Data.md)
+* [7.0: Expanding Bitcoin Transactions with Multisigs](docs/07_0_Expanding_Bitcoin_Transactions_Multisigs.md)
+  * [7.1: Creating a Multisig with Public Keys](docs/07_1_Creating_Multisig_Public_Keys.md)
+  * [7.2: Creating a Multisig with Descriptors](docs/07_2_Creating_Multisig_Descriptors.md)
+  * [7.3: Spending a Transaction with a Multisig](docs/07_3_Spending_a_Transaction_to_a_Multisig.md)
+* [8.0: Expanding Bitcoin Transactions with PSBTs](docs/08_0_Expanding_Bitcoin_Transactions_PSBTs.md)
+  * [8.1: Spending a Multisig with a PSBT[(08_1_Spending_a_Multisig_with_a_PSBT.md)
+  * [8.2: Understanding the PSBT](docs/08_2_Understanding_the_PSBT.md)
+  * [8.3: Using a Partially Signed Bitcoin Transaction](docs/08_3_Using_a_Partially_Signed_Bitcoin_Transaction.md)
+  * [8.4: Creating Animated QR Codes](docs/08_4_Creating_Animated_QR_Codes.md)
+* [9.0: Expanding Bitcoin Transactions in Other Ways](docs/09_0_Expanding_Bitcoin_Transactions_Other.md)
+  * [9.1: Sending a Transaction with a Locktime](docs/09_1_Sending_a_Transaction_with_a_Locktime.md)
+  * [9.2: Sending a Transaction with Data](docs/09_2_Sending_a_Transaction_with_Data.md)
 
-### PART THREE: BITCOIN SCRIPTING
+### PART FOUR: IMPORTING & EXPORTING YOUR SECRETS
 
-**Status:** Finished. Updated for 0.20 and btcdeb.
+### PART FIVE: SCRIPTING WITH BITCOIN
 
-* [9.0: Introducing Bitcoin Scripts](09_0_Introducing_Bitcoin_Scripts.md)
-  * [9.1: Understanding the Foundation of Transactions](09_1_Understanding_the_Foundation_of_Transactions.md)
-  * [9.2: Running a Bitcoin Script](09_2_Running_a_Bitcoin_Script.md)
-  * [9.3: Testing a Bitcoin Script](09_3_Testing_a_Bitcoin_Script.md)
-  * [9.4: Scripting a P2PKH](09_4_Scripting_a_P2PKH.md)
-  * [9.5: Scripting a P2WPKH](09_5_Scripting_a_P2WPKH.md)
-* [10.0: Embedding Bitcoin Scripts in P2SH Transactions](10_0_Embedding_Bitcoin_Scripts_in_P2SH_Transactions.md)
-  * [10.1: Understanding the Foundation of P2SH](10_1_Understanding_the_Foundation_of_P2SH.md)
-  * [10.2: Building the Structure of P2SH](10_2_Building_the_Structure_of_P2SH.md)
-  * [10.3: Running a Bitcoin Script with P2SH](10_3_Running_a_Bitcoin_Script_with_P2SH.md)
-  * [10.4: Scripting a Multisig](10_4_Scripting_a_Multisig.md)
-  * [10.5: Scripting a Segwit Script](10_5_Scripting_a_Segwit_Script.md)
-  * [10.6: Spending a P2SH Transaction](10_6_Spending_a_P2SH_Transaction.md)
-* [11.0: Empowering Timelock with Bitcoin Scripts](11_0_Empowering_Timelock_with_Bitcoin_Scripts.md)
-  * [11.1: Understanding Timelock Options](11_1_Understanding_Timelock_Options.md)
-  * [11.2: Using CLTV in Scripts](11_2_Using_CLTV_in_Scripts.md)
-  * [11.3: Using CSV in Scripts](11_3_Using_CSV_in_Scripts.md)
-* [12.0: Expanding Bitcoin Scripts](12_0_Expanding_Bitcoin_Scripts.md)
-  * [12.1: Using Script Conditionals](12_1_Using_Script_Conditionals.md)
-  * [12.2: Using Other Script Commands](12_2_Using_Other_Script_Commands.md)
-* [13.0: Designing Real Bitcoin Scripts](13_0_Designing_Real_Bitcoin_Scripts.md)
-  * [13.1: Writing Puzzles Scripts](13_1_Writing_Puzzle_Scripts.md)
-  * [13.2: Writing Complex Multisig Scripts](13_2_Writing_Complex_Multisig_Scripts.md)
-  * [13.3: Empowering Bitcoin with Scripts](13_3_Empowering_Bitcoin_with_Scripts.md)
+* [11.0: Introducing Bitcoin Scripts](docs/11_0_Introducing_Bitcoin_Scripts.md)
+  * [11.1: Understanding the Foundation of Transactions](docs/11_1_Understanding_the_Foundation_of_Transactions.md)
+  * [11.2: Running a Bitcoin Script](docs/11_2_Running_a_Bitcoin_Script.md)
+  * [11.3: Testing a Bitcoin Script](docs/11_3_Testing_a_Bitcoin_Script.md)
+  * [11.4: Scripting a P2PKH](docs/11_4_Scripting_a_P2PKH.md)
+  * [11.5: Scripting a P2WPKH](docs/11_5_Scripting_a_P2WPKH.md)
+* [12.0: Embedding Bitcoin Scripts in P2SH Transactions](docs/12_0_Embedding_Bitcoin_Scripts_in_P2SH_Transactions.md)
+  * [12.1: Understanding the Foundation of P2SH](docs/12_1_Understanding_the_Foundation_of_P2SH.md)
+  * [12.2: Building the Structure of P2SH](docs/12_2_Building_the_Structure_of_P2SH.md)
+  * [12.3: Running a Bitcoin Script with P2SH](docs/12_3_Running_a_Bitcoin_Script_with_P2SH.md)
+  * [12.4: Scripting a Multisig](docs/12_4_Scripting_a_Multisig.md)
+  * [12.5: Scripting a Segwit Script](docs/12_5_Scripting_a_Segwit_Script.md)
+  * [12.6: Spending a P2SH Transaction](docs/12_6_Spending_a_P2SH_Transaction.md)
+* [13.0: Empowering Timelock with Bitcoin Scripts](docs/13_0_Empowering_Timelock_with_Bitcoin_Scripts.md)
+  * [13.1: Understanding Timelock Options](docs/13_1_Understanding_Timelock_Options.md) [**TO UPDATE**]
+  * [13.2: Using CLTV in Scripts](docs/13_2_Using_CLTV_in_Scripts.md)
+  * [13.3: Using CSV in Scripts](docs/13_3_Using_CSV_in_Scripts.md)
+* [14.0: Expanding Bitcoin Scripts](docs/14_0_Expanding_Bitcoin_Scripts.md)
+  * [14.1: Using Script Conditionals](docs/14_1_Using_Script_Conditionals.md)
+  * [14.2: Using Other Script Commands](docs/14_2_Using_Other_Script_Commands.md)
+* [15.0: Improving Bitcoin Scripts with Taproot](docs/15_0_Improving_Bitcoin_Scripts_with_Taproot.md) [**TO WRITE**]
+   * SECTIONS TBD, BASED ON WHAT'S IN NEW CHAPTERS 9 + 10
+* [16.0: Designing Real Bitcoin Scripts](docs/16_0_Designing_Real_Bitcoin_Scripts.md)
+  * [16.1: Writing Puzzles Scripts](docs/16_1_Writing_Puzzle_Scripts.md)
+  * [16.2: Writing Complex Multisig Scripts](docs/16_2_Writing_Complex_Multisig_Scripts.md)
+  * [16.3: Empowering Bitcoin with Scripts](docs/16_3_Empowering_Bitcoin_with_Scripts.md)
 
-### PART FOUR: PRIVACY
+### PART SIX: UPGRADING TO TAPROOT
 
-**Status:** Finished.
+* [9.0: Expanding Bitcoin Transactions with Schnorr](docs/09_0_Expanding_Bitcoin_Transactions_with_Schnorr.md) [**TO WRITE**]
+  * [9.1: Understanding Schnorr & Taproot](docs/09_1_Understanding_Schnorr_Taproot.md) [**TO WRITE**]
+  * [9.2: Sending Schnorr Signed Transactions](docs/09_2_Sending_Schnorr_Signed_Transactions.md) [**TO WRITE**]
+  * [9.3: Sending a Schnorr Multisig](docs/09_3_Sending_a_Schnorr_Multisig.md) [**TO WRITE**]    
+  * [9.4: Sending FROST Signed Transactions](docs/09_4_Sending_FROST_Signed_Transactions.md) [**TO WRITE**]
+* [10.0: Expanding Bitcoin Transactions with Taproot](docs/10_0_Expanding_Bitcoin_Transactions_with_Taproot.md) [**TO WRITE**]
+  * [10.1: Sending Basic Taproot Transactions](docs/10_1_Sending_Basic_Taproot_Transactions.md) [**TO WRITE**]
+  * [10.2: Sending Advanced Taproot Transactions](docs/10_2_Sending_Advanced_Taproot_Transactions.md) [**TO WRITE**]
 
-* [14.0: Using Tor](14_0_Using_Tor.md)
-  * [14.1: Verifying Your Tor Setup](14_1_Verifying_Your_Tor_Setup.md)
-  * [14.2: Changing Your Bitcoin Hidden Services](14_2_Changing_Your_Bitcoin_Hidden_Services.md)
-  * [14.3: Adding SSH Hidden Services](14_3_Adding_SSH_Hidden_Services.md)
+### PART SEVEN: MAINTAINING PRIVACY
 
-* [15.0: Using i2p](15_0_Using_i2p.md)
-  * [15.1: Bitcoin Core as an I2P (Invisible Internet Project) service](15_1_i2p_service.md)
+* [17.0: Using Tor](docs/16_0_Using_Tor.md)
+  * [17.1: Verifying Your Tor Setup](docs/17_1_Verifying_Your_Tor_Setup.md)
+  * [17.2: Changing Your Bitcoin Hidden Services](docs/17_2_Changing_Your_Bitcoin_Hidden_Services.md)
+  * [17.3: Adding SSH Hidden Services](docs/17_3_Adding_SSH_Hidden_Services.md)
+
+* [18.0: Using i2p](docs/18_0_Using_i2p.md)
+  * [18.1: Bitcoin Core as an I2P (Invisible Internet Project) service](docs/18_1_i2p_service.md)
+
+[TODO: CONSIDER IF CJDNS Network FITS IN HERE, possibly as 18.2, with the section renamed "Other Privacy Options" or something]
+
+---
+
+_Everything over this line is on the backburner currently; files are being labeled P1, P2, P3, and L1, L2 and we'll figure out what to do with them later._
 
 ### PART FIVE: PROGRAMMING WITH RPC
 
 **Status:** Finished.
 
-* [16.0: Talking to Bitcoind with C](16_0_Talking_to_Bitcoind.md)
-  * [16.1: Accessing Bitcoind in C with RPC Libraries](16_1_Accessing_Bitcoind_with_C.md)
-  * [16.2: Programming Bitcoind in C with RPC Libraries](16_2_Programming_Bitcoind_with_C.md)
-  * [16.3: Receiving Notifications in C with ZMQ Libraries](16_3_Receiving_Bitcoind_Notifications_with_C.md)
-* [17.0: Programming Bitcoin with Libwally](17_0_Programming_with_Libwally.md)
-   * [17.1: Setting Up Libwally](17_1_Setting_Up_Libwally.md)
-   * [17.2: Using BIP39 in Libwally](17_2_Using_BIP39_in_Libwally.md)
-   * [17.3: Using BIP32 in Libwally](17_3_Using_BIP32_in_Libwally.md)
-   * [17.4: Using PSBTs in Libwally](17_4_Using_PSBTs_in_Libwally.md)
-   * [17.5: Using Scripts in Libwally](17_5_Using_Scripts_in_Libwally.md)
-   * [17.6: Using Other Functions in Libwally](17_6_Using_Other_Functions_in_Libwally.md)
-   * [17.7: Integrating Libwally and Bitcoin-CLI](17_7_Integrating_Libwally_and_Bitcoin-CLI.md)
-* [18.0: Talking to Bitcoind with Other Languages](18_0_Talking_to_Bitcoind_Other.md)
-  * [18.1: Accessing Bitcoind with Go](18_1_Accessing_Bitcoind_with_Go.md)
-  * [18.2: Accessing Bitcoind with Java](18_2_Accessing_Bitcoind_with_Java.md)
-  * [18.3: Accessing Bitcoind with Node JS](18_3_Accessing_Bitcoind_with_NodeJS.md)
-  * [18.4: Accessing Bitcoind with Python](18_4_Accessing_Bitcoind_with_Python.md)
-  * [18.5: Accessing Bitcoind with Rust](18_5_Accessing_Bitcoind_with_Rust.md)
-  * [18.6: Accessing Bitcoind with Swift](18_6_Accessing_Bitcoind_with_Swift.md)
+* [P1.0: Talking to Bitcoind with C](docs/P1_0_Talking_to_Bitcoind.md)
+  * [P1.1: Accessing Bitcoind in C with RPC Libraries](docs/P1_1_Accessing_Bitcoind_with_C.md)
+  * [P1.2: Programming Bitcoind in C with RPC Libraries](docs/P1_2_Programming_Bitcoind_with_C.md)
+  * [P1.3: Receiving Notifications in C with ZMQ Libraries](docs/P1_3_Receiving_Bitcoind_Notifications_with_C.md)
+* [P2.0: Programming Bitcoin with Libwally](docs/P2_0_Programming_with_Libwally.md)
+   * [P2.1: Setting Up Libwally](docs/P2_1_Setting_Up_Libwally.md)
+   * [P2.2: Using BIP39 in Libwally](docs/P2_2_Using_BIP39_in_Libwally.md)
+   * [P2.3: Using BIP32 in Libwally](docs/P2_3_Using_BIP32_in_Libwally.md)
+   * [P2.4: Using PSBTs in Libwally](docs/P2_4_Using_PSBTs_in_Libwally.md)
+   * [P2.5: Using Scripts in Libwally](docs/P2_5_Using_Scripts_in_Libwally.md)
+   * [P2.6: Using Other Functions in Libwally](docs/P2_6_Using_Other_Functions_in_Libwally.md)
+   * [P2.7: Integrating Libwally and Bitcoin-CLI](docs/P2_7_Integrating_Libwally_and_Bitcoin-CLI.md)
+* [P3.0: Talking to Bitcoind with Other Languages](docs/P3_0_Talking_to_Bitcoind_Other.md)
+  * [P3.1: Accessing Bitcoind with Go](docs/P3_1_Accessing_Bitcoind_with_Go.md)
+  * [P3.2: Accessing Bitcoind with Java](docs/P3_2_Accessing_Bitcoind_with_Java.md)
+  * [P3.3: Accessing Bitcoind with Node JS](docs/P3_3_Accessing_Bitcoind_with_NodeJS.md)
+  * [P3.4: Accessing Bitcoind with Python](docs/P3_4_Accessing_Bitcoind_with_Python.md)
+  * [P3.5: Accessing Bitcoind with Rust](docs/P3_5_Accessing_Bitcoind_with_Rust.md)
+  * [P3.6: Accessing Bitcoind with Swift](docs/P3_6_Accessing_Bitcoind_with_Swift.md)
 
 ### PART SIX: USING LIGHTNING-CLI
 
 **Status:** Finished.
 
-* [19.0: Understanding Your Lightning Setup](19_0_Understanding_Your_Lightning_Setup.md)
-  * [19.1: Verifying Your core lightning Setup](19_1_Verifying_Your_Lightning_Setup.md)
-  * [19.2: Knowing Your core lightning Setup](19_2_Knowing_Your_lightning_Setup.md)
-     * [Interlude: Accessing a Second Lightning Node](19_2__Interlude_Accessing_a_Second_Lightning_Node.md)
-  * [19.3: Creating a Lightning Channel](19_3_Setting_Up_a_Channel.md)
-* [20.0: Using Lightning](20_0_Using_Lightning.md)
-  * [20.1: Generating a Payment Request](20_1_Generate_a_Payment_Request.md)
-  * [20.2: Paying an Invoice](20_2_Paying_a_Invoice.md)
-  * [20.3: Closing a Lighnting Channel]((20_3_Closing_a_Channel.md))
-  * [20.4: Expanding the Lightning Network](20_4_Lightning_Network_Review.md)
+* [L1.0: Understanding Your Lightning Setup](docs/L1_0_Understanding_Your_Lightning_Setup.md)
+  * [L1.1: Verifying Your core lightning Setup](docs/L1_1_Verifying_Your_Lightning_Setup.md)
+  * [L1.2: Knowing Your core lightning Setup](docs/L1_2_Knowing_Your_lightning_Setup.md)
+     * [Interlude: Accessing a Second Lightning Node](docs/L1_2a_Interlude_Accessing_a_Second_Lightning_Node.md)
+  * [L1.3: Creating a Lightning Channel](docs/L1_3_Setting_Up_a_Channel.md)
+* [L2.0: Using Lightning](docs/L2_0_Using_Lightning.md)
+  * [L2.1: Generating a Payment Request](docs/L2_1_Generate_a_Payment_Request.md)
+  * [L2.2: Paying an Invoice](docs/L2_2_Paying_a_Invoice.md)
+  * [L2.3: Closing a Lighnting Channel](docs/(L2_3_Closing_a_Channel.md))
+  * [L2.4: Expanding the Lightning Network](docs/L2_4_Lightning_Network_Review.md)
 
 ### APPENDICES
 
 **Status:** Finished.
 
-* [Appendices](A0_Appendices.md)
-  * [Appendix I: Understanding Bitcoin Standup](A1_0_Understanding_Bitcoin_Standup.md)
-  * [Appendix II: Compiling Bitcoin from Source](A2_0_Compiling_Bitcoin_from_Source.md)
-  * [Appendix III: Using Bitcoin Regtest](A3_0_Using_Bitcoin_Regtest.md)
+* [Appendices](docs/A0_Appendices.md)
+  * [Appendix I: Understanding Bitcoin Standup](docs/A1_0_Understanding_Bitcoin_Standup.md)
+  * [Appendix II: Compiling Bitcoin from Source](docs/A2_0_Compiling_Bitcoin_from_Source.md)
+  * [Appendix III: Using Bitcoin Regtest](docs/A3_0_Using_Bitcoin_Regtest.md)
 
 ## Status - Beta
 
-v2.2.2 of **Learning Bitcoin from the Command Line** is feature complete and has undergone full editing and integration. It is ready for learning. However, it is out-of-date, focused on Bitcoin Core 22.0. We are currently working on [v3.0](TODO-30.md) of the course, for release toward the end of 2026. If you'd like to support work of that sort, become a [GitHub Sponsor](https://github.com/sponsors/BlockchainCommons) or support us at our [BTCPay Server](https://btcpay.blockchaincommons.com/), and let us know that **Learning Bitcoin** was the reason why.
+v2.2.2 of **Learning Bitcoin from the Command Line** is feature complete and has undergone full editing and integration. It is ready for learning. However, it is out-of-date, focused on Bitcoin Core 22.0. We are currently working on [v3.0](docs/TODO.md) of the course, for release toward the end of 2026. If you'd like to support work of that sort, become a [GitHub Sponsor](https://github.com/sponsors/BlockchainCommons) or support us at our [BTCPay Server](https://btcpay.blockchaincommons.com/), and let us know that **Learning Bitcoin** was the reason why.
 
 ### Version History
 
@@ -245,7 +266,7 @@ Additional contributions are listed below:
 
 | Role                | Names                                    |
 | ------------------- | ---------------------------------------- |
-| ***Contributors:*** | [gg2001](https://github.com/gg2001) (Go, Node.js sections), [gorazdko](https://github.com/gorazdko) (Rust section), [Javier Vargas](https://github.com/javiervargas) (C, Java, Lightning, Tor sections), [jodobear](https://github.com/jodobear) (Appendix: Compiling Bitcoin, Python section), [Prayank](    https://github.com/prayank23) (i2p sections)                               |
+| ***Contributors:*** | [gg2001](https://github.com/gg2001) (Go, Node.js sections), [gorazdko](https://github.com/gorazdko) (Rust section), [Javier Vargas](https://github.com/javiervargas) (C, Java, Lightning, Tor sections), [jodobear](https://github.com/jodobear) (Appendix: Compiling Bitcoin, Python section), [Prayank](docs/    https://github.com/prayank23) (i2p sections)                               |
 | ***Reviewers:***    | Glen Willem [@gwillem](https://github.com/gwillem) |
 | ***Sponsors:***     | Blockstream Corporation                  |
 
