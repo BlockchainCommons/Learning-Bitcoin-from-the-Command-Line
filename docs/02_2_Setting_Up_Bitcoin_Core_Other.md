@@ -41,6 +41,12 @@ Be sure that you are installing on a current version of your OS, to
 avoid problems down the line. As of this writing, this course is
 tested on Debian 13.
 
+
+> ⚠️🍎 **Mac Warning.** If you are using a Mac, we suggest you change
+your shell from `zsh` to `bash` for this course, as that is default
+Debian shell that was used as the foundation of this course.
+
+
 ## What's Next?
 
 Unless you want to return to one of the other methodologies for creating a Bitcoin-Core node, you should:
