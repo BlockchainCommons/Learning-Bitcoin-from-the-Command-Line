@@ -536,6 +536,21 @@ reading of the descriptor and the usage of the descriptor into
 discrete steps, but if you were building a Bitcoin application, you'd
 probably do something more like this.
 
+## Stay Up to Date
+
+PSBT v2, defined in [BIP
+370](https://github.com/bitcoin/bips/blob/master/bip-0370.mediawiki#user-content-Constructor)
+introduced a new PSBT role called "Constructor". This divides up the
+traditional Creator role, so that a Creator creates a PSBT with no
+inputs or outputs and then the Constructor adds them.
+
+![](/images/08_2_psbt-roles-for-cli-4.png)
+
+Usually the Creator and Constructor will be the same entity. The
+differentiation doesn't matter for the examples above, but here's what
+it means if you're ever told that the next step in a PSBT is the
+Constructor.
+
 ## Summary: Understanding the PSBT Process
 
 Creating a PSBT involves a somewhat complex workflow of Creating,
