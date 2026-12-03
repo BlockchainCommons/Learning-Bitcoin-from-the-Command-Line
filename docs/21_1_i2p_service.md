@@ -177,3 +177,7 @@ open a terminal window and type `i2prouter start`. Then visit
 Button" next to SAM application Bridge. On the left side of the page,
 there should be a green light next to "Shared Clients".
 
+## What's Next?
+
+This is the end of the course proper, but if you want to continuing into the appendices, the first is 
+[Appendix I: Understanding Bitcoin Standup](A1_0_Understanding_Bitcoin_Standup.md).

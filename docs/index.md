@@ -135,7 +135,13 @@ complete state.</i>
     * [20.3: Adding SSH Hidden Services](20_3_Adding_SSH_Hidden_Services.md)
 * [**21.0: Using i2p**](21_0_Using_i2p.md)
     * [21.1: Running Bitcoin as an i2p Service](21_1_i2p_service.md)
-    
+
+## Appendices
+
+* [**Appendix I: Understanding Bitcoin Standup**](A1_0_Understanding_Bitcoin_Standup.md)
+* [**Appendix II: Compiling Bitcoin from Source](A2_0_Compiling_Bitcoin_from_Source.md)
+* [**Appendix III: Using Bitcoin Regtest**](A3_0_Using_Bitcoin_Regtest.md)
+
 ---
 
 > _Learning Bitcoin v1.0 was created in part under the sponsorship of [Blockstream](https://blockstream.com/). Learning Bitcoin v2.0 was self-funded by [Blockchain Commons](https://www.blockchaincommons.com/). Learning Bitcoin v3.0 was funded by a grant from [HRF](https://hrf.org/)._
