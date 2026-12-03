@@ -1,4 +1,4 @@
-# Chapter 19: Understanding Your Lighting Setup
+# Chapter L1: Understanding Your Lighting Setup
 
 > :information_source: **NOTE:** This is a draft in progress, so that I can get some feedback from early reviewers. It is not yet ready for learning.
 
