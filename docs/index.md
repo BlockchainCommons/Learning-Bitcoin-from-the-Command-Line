@@ -139,7 +139,7 @@ complete state.</i>
 ## Appendices
 
 * [**Appendix I: Understanding Bitcoin Standup**](A1_0_Understanding_Bitcoin_Standup.md)
-* [**Appendix II: Compiling Bitcoin from Source](A2_0_Compiling_Bitcoin_from_Source.md)
+* [**Appendix II: Compiling Bitcoin from Source**](A2_0_Compiling_Bitcoin_from_Source.md)
 * [**Appendix III: Using Bitcoin Regtest**](A3_0_Using_Bitcoin_Regtest.md)
 
 ---
