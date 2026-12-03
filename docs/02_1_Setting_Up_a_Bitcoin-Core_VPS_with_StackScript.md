@@ -80,7 +80,7 @@ You're now ready to create a node based on the Stackscript.
 3. Fill in a short and a fully qualified hostname
    * **Short Hostname.** Pick a name for your VPS. For example, "mybtctest".
    * **Fully Qualified Hostname.** If you're going to include this VPS as part of a network with full DNS records, type in the hostname with its domain. For example, "mybtctest.mydomain.com". Otherwise, just repeat the short hostname and add ".local", for example "mybtctest.local".
-4. Fill in the appropriate advanced options. 
+3. Fill in the appropriate advanced options. 
    * **Installation Type.** This is likely "Mainnet" or "Pruned Mainnet" if you are setting up a node for usage and "Signet" or "Pruned Signet" if you're just playing around. The bulk of this tutorial will assume you chose "Pruned Signet", but you should still be able to follow along with other types. See the [Synopsis](#synopsis-bitcoin-installation-types) for more information on these options. 
    * **Timezone.** The timezone your machine is set to.
    * **Security: Tor X25519 Public Key.** This is a public key to add to Tor's list of authorized clients. If you don't use it, anyone who gets the QR code for your node can access it. You'll get this public key from whichever client you're using to connect to your node. For example, if you use [FullyNoded 2](https://github.com/BlockchainCommons/FullyNoded-2), you can go to its settings and "Export Tor V3 Authentication Public Key" for use here. (In cases where you're just working from the command line, don't worry about this!)
@@ -131,11 +131,19 @@ If you are running a deployment that will be transacting real Bitcoins, you may 
 
 You may now want to change your Linode VPS's name from the default `linodexxxxxxxx`. For instance you might name it `bitcoin-signet-pruned` to differentiate it from other VPSs in your account.
 
-The last thing you need to do is enter a root password. (If you missed anything, you'll be told so now!). You'll also have the option to add an SSH key for the root user. We again suggest doing so for both security and convenience purposes.
+The "Security" section  will allow you to enter an SSH key for the root user, just like you did for the standup user.
+You then must enter a root password.
 
-Linode at this point offers a few choices that have changed over time, but currently include: disk encryption, VPC, firewall, and VLAN. These are generally security features that you would want to consider for a real-world deployment, but don't need to worry about for a testing deployment. (We'd suggest at least a firewall and the disk encryption for a real-world deployment, but we leave that to you and your security people.)
+Linode at this point offers a few choices that have changed over time,
+but currently include: disk encryption, VPC, firewall, and VLAN. These
+are generally security features that you would want to consider for a
+real-world deployment, but don't need to worry about for a testing
+deployment. (We'd suggest at least a firewall and the disk encryption
+for a real-world deployment, but we leave that to you and your
+security people.) So, just leave them be other than the "Public
+Interface Firewall" where you must select "No firewall".
 
-Click "Deploy" to initialize your disks and to prepare your VPS. The
+Click "Create Linode" to initialize your disks and to prepare your VPS. The
 whole queue should run in less than a minute. When it's done you
 should see it in the "Host Job Queue", green "Success" buttons stating
 "Disk Create from StackScript - Setting password for root… done." and
