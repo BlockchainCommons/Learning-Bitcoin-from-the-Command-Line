@@ -1,4 +1,4 @@
-# 20.2: Paying an Invoice
+# L2.2: Paying an Invoice
 
 > :information_source: **NOTE:** This section has been recently added to the course and is an early draft that may still be awaiting review. Caveat reader.
 
@@ -203,4 +203,4 @@ Once you've got an invoice, it's easy enough to pay with a single command in Lig
 
 ## What's Next?
 
-Continue "Using Lighting" with [§20.3: Closing a Channel](20_3_Closing_a_Channel.md).
+Continue "Using Lighting" with [§L2.3: Closing a Channel](L2_3_Closing_a_Channel.md).

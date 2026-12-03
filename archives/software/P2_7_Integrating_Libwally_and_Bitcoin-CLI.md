@@ -1,4 +1,4 @@
-# 17.7: Integrating Libwally and Bitcoin-CLI
+# P2.7: Integrating Libwally and Bitcoin-CLI
 
 > :information_source: **NOTE:** This section has been recently added to the course and is an early draft that may still be awaiting review. Caveat reader.
 
@@ -326,4 +326,5 @@ With a foundational knowledge of Libwally, you can now complement all of the wor
 
 ## What's Next?
 
-Learn about other sorts of programming in [Chapter 18: Talking to Bitcoind with Other Languages](18_0_Talking_to_Bitcoind_Other.md).
+Learn about other sorts of programming in [Chapter P3: Talking to
+Bitcoind with Other Languages](P3_0_Talking_to_Bitcoind_Other.md).

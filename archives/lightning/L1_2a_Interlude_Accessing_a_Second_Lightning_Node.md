@@ -320,6 +320,6 @@ You always need two Lightning nodes to form a channel. If you don't have someone
 
 ## What's Next?
 
-Though you've possibly created an LND, core lightning will remain the heart of our examples until we need to start using both of them, in [Chapter 19](19_0_Understanding_Your_Lightning_Setup.md).
+Though you've possibly created an LND, core lightning will remain the heart of our examples until we need to start using both of them, in [Chapter L1](L1_0_Understanding_Your_Lightning_Setup.md).
 
-Continue "Understanding Your Lightning Setup" with [§19.3: Setting Up_a_Channel](19_3_Setting_Up_a_Channel.md).
+Continue "Understanding Your Lightning Setup" with [§L1.3: Setting Up_a_Channel](L1_3_Setting_Up_a_Channel.md).

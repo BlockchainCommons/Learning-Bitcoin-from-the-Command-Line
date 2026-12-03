@@ -142,6 +142,19 @@ complete state.</i>
 * [**Appendix II: Compiling Bitcoin from Source**](A2_0_Compiling_Bitcoin_from_Source.md)
 * [**Appendix III: Using Bitcoin Regtest**](A3_0_Using_Bitcoin_Regtest.md)
 
+## Deprecated Content
+
+Past versions of the course have content that was deprecated in v3 of
+the course, which brought it back to its central core of "Learning
+Bitcoin from the Command Line". This deprecated content includes a
+section on HWI, a few chapters on lightning and a few chapters on
+programming.
+
+This material can be found at our deprecated table of contents, but it
+has not been updated.
+
+* [**Deprecated Content Table of Contents**](https://github.com/BlockchainCommons/Learning-Bitcoin-from-the-Command-Line/blob/master/archives)
+
 ---
 
 > _Learning Bitcoin v1.0 was created in part under the sponsorship of [Blockstream](https://blockstream.com/). Learning Bitcoin v2.0 was self-funded by [Blockchain Commons](https://www.blockchaincommons.com/). Learning Bitcoin v3.0 was funded by a grant from [HRF](https://hrf.org/)._

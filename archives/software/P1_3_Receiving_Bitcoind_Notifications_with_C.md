@@ -1,4 +1,4 @@
-# 16.3 Receiving Notifications in C with ZMQ  Libraries
+# P1.3 Receiving Notifications in C with ZMQ  Libraries
 
 > :information_source: **NOTE:** This section has been recently added to the course and is an early draft that may still be awaiting review. Caveat reader.
 
@@ -151,7 +151,7 @@ By using the ZMQ framework, you can easily receive notifications by subscribing 
 
 ## What's Next?
 
-Learn more about "Programming with RPC" in [Chapter 17: Programming Bitcoin with Libwally](17_0_Programming_with_Libwally.md).
+Learn more about "Programming with RPC" in [Chapter P2: Programming Bitcoin with Libwally](P2_0_Programming_with_Libwally.md).
 
 
 

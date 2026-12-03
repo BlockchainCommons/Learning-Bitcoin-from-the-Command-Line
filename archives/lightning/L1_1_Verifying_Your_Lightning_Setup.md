@@ -1,4 +1,4 @@
-# 19.1: Creating a core lightning Setup
+# L1.1: Creating a core lightning Setup
 
 > :information_source: **NOTE:** This section has been recently added to the course and is an early draft that may still be awaiting review. Caveat reader.
 
@@ -265,7 +265,7 @@ Before you start playing with lightning, you should make sure that your aliases 
 
 ## What's Next?
 
-Continue "Understanding Your Lightning Setup" with [§19.2: Knowing Your Lightning Setup](19_2_Knowing_Your_lightning_Setup.md).
+Continue "Understanding Your Lightning Setup" with [§L1.2: Knowing Your Lightning Setup](L1_2_Knowing_Your_lightning_Setup.md).
 
 ## Variant: Install from Ubuntu ppa
 

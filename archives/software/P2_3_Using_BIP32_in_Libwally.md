@@ -1,4 +1,4 @@
-# 17.3: Using BIP32 in Libwally
+# P2.3: Using BIP32 in Libwally
 
 > :information_source: **NOTE:** This section has been recently added to the course and is an early draft that may still be awaiting review. Caveat reader.
 
@@ -141,4 +141,4 @@ An HD wallet allows you to generate a vast number of keys from a single seed. Yo
 
 ## What's Next?
 
-Learn more about "Programming Bitcoin with Libwally" in [17.4: Using PSBTs in Libwally](17_4_Using_PSBTs_in_Libwally.md).
+Learn more about "Programming Bitcoin with Libwally" in [P2.4: Using PSBTs in Libwally](P2_4_Using_PSBTs_in_Libwally.md).

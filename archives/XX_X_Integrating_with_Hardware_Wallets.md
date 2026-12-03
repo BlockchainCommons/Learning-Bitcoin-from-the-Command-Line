@@ -1,4 +1,4 @@
-# 7.3: Integrating with Hardware Wallets
+# Integrating with Hardware Wallets
 
 > :information_source: **NOTE:** This section has been recently added to the course and is an early draft that may still be awaiting review. Caveat reader.
 

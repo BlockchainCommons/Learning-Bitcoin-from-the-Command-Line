@@ -1,4 +1,4 @@
-# 20.1: Generating a Payment Request
+# L2.1: Generating a Payment Request
 
 > :information_source: **NOTE:** This section has been recently added to the course and is an early draft that may still be awaiting review. Caveat reader.
 
@@ -181,4 +181,4 @@ In most cases you need to receive an invoice to use Lightning Network payments. 
 
 ## What's Next?
 
-Continue "Using Lightning" with [§20.2: Paying_a_Invoice](20_2_Paying_a_Invoice.md).
+Continue "Using Lightning" with [§L2.2: Paying_a_Invoice](L2_2_Paying_a_Invoice.md).

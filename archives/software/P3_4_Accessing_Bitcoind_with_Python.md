@@ -1,4 +1,4 @@
-# 18.4: Accessing Bitcoind with Python
+# P3.4: Accessing Bitcoind with Python
 
 > :information_source: **NOTE:** This section has been recently added to the course and is an early draft that may still be awaiting review. Caveat reader.
 
@@ -457,7 +457,7 @@ Accessing Bitcoind with Python is very easy while using the `python-bitcoinrpc` 
 
 ## What's Next?
 
-Learn more about "Talking to Bitcoin in Other Languages" in [18.5: Accessing Bitcoin with Rust](18_5_Accessing_Bitcoind_with_Rust.md).
+Learn more about "Talking to Bitcoin in Other Languages" in [P3.5: Accessing Bitcoin with Rust](P3_5_Accessing_Bitcoind_with_Rust.md).
 
 ## Variant: Build Python from Source
 
