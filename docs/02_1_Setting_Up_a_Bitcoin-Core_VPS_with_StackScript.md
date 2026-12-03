@@ -178,7 +178,7 @@ which will display the current progress of installation, as described
 in the next section. 
 ## Verify Your Installation
 
-You'll know that stackscrpit is done when the `tail` of the `standup.log` says something like the following:
+You'll know that StackScript is done when the `tail` of the `standup.log` says something like the following:
 ```sh
 | /root/StackScript - Bitcoin is setup as a service and will automatically start if your VPS reboots and so is Tor
 | /root/StackScript - You can manually stop Bitcoin with: sudo systemctl stop bitcoind.service
