@@ -157,7 +157,7 @@ transaction can result in lost money!) So triple check it all.
 
 ### Understand the Transaction Fee
 
-Each transaction has a fee associated with. It's _implicit_ when you
+Each transaction has a fee associated with it. It's _implicit_ when you
 send a raw transaction: the amount that you will pay as a fee is
 always equal to the amount of your input minus the amount of your
 output. So, you have to decrease your output a little bit from your

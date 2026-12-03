@@ -170,7 +170,7 @@ transaction fee.
 > 🔥 ***What is the power of CPFP?*** Mostly, CPFP is only useful to
 get funds unstuck when you're the recipient and the sender isn't being
 helpful for whatever reason. It doesn't have the more powerful
-possibilities of RBF, but is an alternatve way to exert control over a
+possibilities of RBF, but is an alternative way to exert control over a
 transaction after it's been placed in the mempool, but before it's
 confirmed in a block.
 

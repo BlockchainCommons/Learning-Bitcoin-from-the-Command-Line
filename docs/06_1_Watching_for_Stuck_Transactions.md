@@ -61,7 +61,7 @@ unconfirmed transactions at a Bitcoin node. These are the transactions
 that a node has received from the peer-to-peer network which are not
 yet included in a block. Each Bitcoin node can have a slightly
 different set of transactions in its mempool: different transactions
-might have propogated to a specific node. This depends on when the
+might have propagated to a specific node. This depends on when the
 node was last started and also its limits on how much it's willing to
 store. When a miner makes a block, they use transactions from their
 own mempool. Then, when a block is verified, all the miners remove the

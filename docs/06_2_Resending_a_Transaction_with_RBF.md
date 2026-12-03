@@ -61,7 +61,7 @@ against the parallel use of `sequence` for relative timelocks. We
 suggest always setting it to "0xffffffff-2", which is what Bitcoin
 Core does, but the other option is to set it to to "1" or to a value
 between 0xf0000000 (4026531840) and 0xffffffff-2 (4294967293). Setting
-`sequence` to "1" effectively makes relative timelocks irrelevent and
+`sequence` to "1" effectively makes relative timelocks irrelevant and
 setting it to 0xf0000000 or higher deactivates them. This is all
 explained in later sections. For now, just choose one of the
 non-conflicting values for `sequence`.
