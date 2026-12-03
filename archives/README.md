@@ -68,9 +68,9 @@ by.
    * [P3.1: Accessing Bitcoind with Go](software/P3_1_Accessing_Bitcoind_with_Go.md)
    * [P3.2: Accessing Bitcoind with Java](software/P3_2_Accessing_Bitcoind_with_Java.md)
    * [P3.3: Accessing Bitcoind with NodeJS](software/P3_3_Accessing_Bitcoind_with_NodeJS.md)
-   * [P3.4: Accessing Bitd with Python](software/P3_4_Accessing_Bitcoind_with_Python.md)
+   * [P3.4: Accessing Bitcoind with Python](software/P3_4_Accessing_Bitcoind_with_Python.md)
    * [P3.5: Accessing Bitcoind with Rust](software/P3_5_Accessing_Bitcoind_with_Rust.md)
-   * [P3.6](software/P3_6_Accessing_Bitcoind_with_Swift.md)
+   * [P3.6: Accessing Bitcoind with Swift](software/P3_6_Accessing_Bitcoind_with_Swift.md)
 
 We have no current plans to revive this material, but if we did chose
 to return to it, we would likely produce a monolithic course in Rust
