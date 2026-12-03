@@ -333,7 +333,9 @@ If it's different every time you type the command, you need to wait before worki
 
 Once it settles at a number, you're ready to continue!
 
-Still, it might be time for a few more espressos. But soon enough, your system will be ready to go, and you'll be read to start experimenting.
+Still, it might be time for a few more espressos. But soon enough,
+your system will be ready to go, and you'll be ready to start
+experimenting.
 
 ## Summary: Setting Up a Bitcoin-Core VPS by Hand
 
@@ -354,7 +356,7 @@ You have a few options for what's next:
 
 **Pruned Mainnet.** This will cut the blockchain you're storing down to just the last 550 blocks. If you're not mining or running some other Bitcoin service, this should be plenty for validation.
 
-**Signet.** This is the newest iteration of a testing network, where Bitcoins don't actually have value and has largely surpassed Testnet. It's intended for experimentation and testing.  Its big advantage is that its block production is more reliable that Testnet, where Testnet could stall out for a while, then produce a bunch of blocks together. 
+**Signet.** This is the newest iteration of a testing network, where Bitcoins don't actually have value and has largely surpassed Testnet. It's intended for experimentation and testing.  Its big advantage is that its block production is more reliable than Testnet, where Testnet could stall out for a while, then produce a bunch of blocks together. 
 
 **Pruned Signet.** The last 550 blocks of Signet.
 
