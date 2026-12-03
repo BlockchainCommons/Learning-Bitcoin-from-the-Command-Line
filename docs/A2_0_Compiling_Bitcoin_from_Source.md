@@ -76,9 +76,10 @@ git clone https://github.com/bitcoin/bitcoin.git
 ```
 
 Check the contents of the repo:
-```
+
+```sh
 ls bitcoin
-````
+```
 It should approximately match the following contents:
 
 ![](/images/A2_git.png)
