@@ -95,6 +95,12 @@ If you're running regtest, it probably contains this line:
 regtest=1
 ```
 
+> ⚠️🍎 **Other OSes May Vary.** Note that the location of files will
+vary on OSes other than the Debian that is suggested as the
+standard. For the Data directory, see [this Wiki
+page](https://en.bitcoin.it/wiki/Data_directory#Default_Location), but
+be aware that other locations may vary as well.
+
 If you want to run several different sorts of nodes simultaneously,
 you should instead leave the signet (or testnet or regtest) flag out
 of your configuration file. You can then choose whether you're using
