@@ -4,9 +4,7 @@
 
 ![](https://www.blockchaincommons.com/images/projects/lbtc-screen.png)
 
-<i>This work is currently <b><font color="red">in process</font></b>,
-but the files linked here have been revised and are in a fairly
-complete state.</i>
+<i>This work is currently current through Bitcoin Core 32.1 in December 2026.</i>
 
 <div style="float: right">
   <p>
