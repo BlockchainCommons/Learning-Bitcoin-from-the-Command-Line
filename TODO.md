@@ -12,7 +12,11 @@ but their additions are generally bounded and known.
 * Revision (multsigs): Update PSBTs so they're all either done with multi-computer or multi-wallet examples
    * Multi-wallet makes it easier for a reader to follow along
 * Update (RPCs): List out all unused RPCs and choose top 20 for new integration
-
+   - Most is likely lower level (blocks, peers, etc) or Bitcoin Core Specific (e.g. labels)
+   - A chapter on lower level work might be possible
+   - Bitcoin Core specific might go in early chapters on wallet
+   - Question is whether it's worthwhile from learning perspective
+   
 ## Parallel Courses
 
 The following parallel courses have been proposed:
