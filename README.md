@@ -7,7 +7,7 @@ Learning Bitcoin from the Command Line v3.0 is our most up-to-date
 version of this course. Choose whichever form you prefer.
 
 * [**LBTCftCL v3.0 MkDocs (web) Version**](https://learningbitcoin.blockchaincommons.com/)
-* [**LBTCftCL v3.0 MD (repo) Version)**](https://github.com/BlockchainCommons/Learning-Bitcoin-from-the-Command-Line/blob/master/docs/index.md)
+* [**LBTCftCL v3.0 MD (repo) Version**](https://github.com/BlockchainCommons/Learning-Bitcoin-from-the-Command-Line/blob/master/docs/index.md)
 
 This version of the course is current through Bitcoin Core 32.1 in December 2026.
 
