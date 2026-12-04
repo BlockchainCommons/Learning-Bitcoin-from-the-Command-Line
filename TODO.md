@@ -2,14 +2,15 @@
 
 The following is a somewhat speculative list of possibilities for a Learning Bitcoin from the Command Line v3.5.
 
-## Longer-Term TODO (Small Tasks)
+## Small Adiditions
 
 The following updates involve updates or the creation of new chapters,
 but their additions are generally bounded and known.
 
 * New Section (Ch.1): The Three "c"s of Privacy
    * Talk about anti-correlation, anti-censorship, and anti-coercion as the three "c"s ("ac"s of privacy)
-1. Close out with return to chapter 1.0 to update (a) new-for-3.0 links; and (b) what the major parts are [and what's happened to Lightning/coding]
+* Revision (multsigs): Update PSBTs so they're all either done with multi-computer or multi-wallet examples
+   * Multi-wallet makes it easier for a reader to follow along
 
 ## Parallel Courses
 
