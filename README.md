@@ -11,9 +11,6 @@ version of this course. Choose whichever form you prefer.
 
 This version of the course is current through Bitcoin Core 32.1 in December 2026.
 
-_Information on work done in updating to LBTCftCL v3.0 can be found on
-the repo at [TODO-30.md](https://github.com/BlockchainCommons/Learning-Bitcoin-from-the-Command-Line/blob/master/TODO-30.md)._
-
 ## Learning Bitcoin Translations
 
 We have two translations of the previous iteration of our course:
@@ -44,6 +41,9 @@ these (but please no AI submissions).
 * Released Version 3.0 which brings the course up to date with 32.1,
 including revisiting all examples and new focus on Signet, descriptor
 wallets, and Taproot.
+
+_Further information on work done in updating to LBTCftCL v3.0 can be found on
+the repo at [TODO-30.md](https://github.com/BlockchainCommons/Learning-Bitcoin-from-the-Command-Line/blob/master/TODO-30.md)._
 
 #### 2.2.2 (January 22, 2026)
 
@@ -80,6 +80,12 @@ wallets, and Taproot.
 
 * Original, extensive but incomplete version
 * Contained comprehensive sections on setup, bitcoin-cli, and scripting
+
+### TODO
+
+Our [TODO file](TODO.md) contains our current thoughts on the next
+step for Learning Bitcoin. If you would like to support this work,
+[mail us](mailto:team@blockchaincommons.com).
 
 ## Origin, Authors, Copyright & Licenses
 
