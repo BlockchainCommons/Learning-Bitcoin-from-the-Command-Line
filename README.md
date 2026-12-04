@@ -41,9 +41,7 @@ these (but please no AI submissions).
 * Released Version 3.0 which brings the course up to date with 32.1,
 including revisiting all examples and new focus on Signet, descriptor
 wallets, and Taproot.
-
-_Further information on work done in updating to LBTCftCL v3.0 can be found on
-the repo at [TODO-30.md](https://github.com/BlockchainCommons/Learning-Bitcoin-from-the-Command-Line/blob/master/TODO-30.md)._
+* Further information on work done in updating to LBTCftCL v3.0 can be found on the repo at [TODO-30.md](https://github.com/BlockchainCommons/Learning-Bitcoin-from-the-Command-Line/blob/master/TODO-30.md).
 
 #### 2.2.2 (January 22, 2026)
 
