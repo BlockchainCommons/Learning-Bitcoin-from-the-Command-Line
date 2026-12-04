@@ -140,6 +140,8 @@
 * [**Appendix II: Compiling Bitcoin from Source**](A2_0_Compiling_Bitcoin_from_Source.md)
 * [**Appendix III: Using Bitcoin Regtest**](A3_0_Using_Bitcoin_Regtest.md)
 
+_Information on work done in updating to LBTCftCL v3.0 can be found on the repo at [TODO-30.md](https://github.com/BlockchainCommons/Learning-Bitcoin-from-the-Command-Line/blob/master/TODO-30.md)._
+
 ## Deprecated Content
 
 Past versions of the course have content that was deprecated in v3 of

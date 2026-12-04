@@ -11,6 +11,9 @@ version of this course. Choose whichever form you prefer.
 
 This version of the course is current through Bitcoin Core 32.1 in December 2026.
 
+_Information on work done in updating to LBTCftCL v3.0 can be found on
+the repo at [TODO-30.md](https://github.com/BlockchainCommons/Learning-Bitcoin-from-the-Command-Line/blob/master/TODO-30.md)._
+
 ## Learning Bitcoin Translations
 
 We have two translations of the previous iteration of our course:
