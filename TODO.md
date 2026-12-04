@@ -11,6 +11,7 @@ but their additions are generally bounded and known.
    * Talk about anti-correlation, anti-censorship, and anti-coercion as the three "c"s ("ac"s of privacy)
 * Revision (multsigs): Update PSBTs so they're all either done with multi-computer or multi-wallet examples
    * Multi-wallet makes it easier for a reader to follow along
+* Update (RPCs): List out all unused RPCs and choose top 20 for new integration
 
 ## Parallel Courses
 
