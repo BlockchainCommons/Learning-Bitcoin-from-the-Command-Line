@@ -130,7 +130,7 @@ NOTIF
 
 ENDIF
 ```
-The unlocking script would be either `0 <pubKeyRequired> <pubKeyA>` or `0 <pubKeyRequired> <pubKeyB>`.
+The unlocking script would be either `0 <sigRequired> <sigA>` or `0 <sigRequired> <sigB>`.
 
 First the Script would check the signatures against `<pubKeyRequired>
 <pubKeyA>`. If that fails, it would check against `<pubKeyRequired>
